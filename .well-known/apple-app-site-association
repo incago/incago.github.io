@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "JPU844Q99E.com.junhakkim.DotGlasses"
+        ],
+        "components": [
+          {
+            "/": "/wearables"
+          }
+        ]
+      }
+    ]
+  }
+}
