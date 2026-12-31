@@ -7,14 +7,14 @@
 <meta name="description" content="Try Dotcha on iPhone and request a private invitation to connect your Ray-Ban Meta glasses.">
 <meta name="referrer" content="no-referrer">
 <title>Dotcha — Beta access</title>
-<link rel="icon" href="/media/icon.png"><link rel="stylesheet" href="/site.css">
+<link rel="icon" href="/media/icon.png"><link rel="stylesheet" href="/site.css?v=beta2">
 <script defer src="/site.js"></script>
 <style>
 main{max-width:1080px;padding:4vh 0 9vh;display:grid;grid-template-columns:44fr 56fr;gap:6%;align-items:start}
 h1{font-size:clamp(50px,5.8vw,82px)}
 h2{font-size:clamp(26px,3vw,36px);margin:12px 0 16px;letter-spacing:-.045em}
 .lead{padding:28px 0}.lead p{font-size:19px;max-width:35ch}
-.art{width:min(82%,340px);margin:20px auto 0}
+.art{width:min(66%,255px);margin:20px auto 0}
 article{padding:clamp(22px,3vw,38px);border-radius:30px;background:#efebff}
 article+article{margin-top:16px;background:white;border:1px solid #dedce6}
 article p{max-width:none;font-size:16px}article p+p{margin-top:12px}
@@ -32,19 +32,27 @@ article a:not(.pill){text-decoration:underline;text-underline-offset:3px}
 <div class="lead">
 <div class="tag"><span></span><b>iPhone · iOS 26.5+</b></div>
 <h1 data-ko="Dotcha 베타">Dotcha beta</h1>
-<p data-ko="iPhone에서 내 Dot과 통화해 보세요. Ray-Ban Meta 안경을 연결하면 통화 중에 사진으로 질문할 수 있어요.">Call your Dot on iPhone. With Ray-Ban Meta glasses, you can send a photo and ask about what you see during a call.</p>
+<p data-ko="데모와 iPhone 음성 통화는 TestFlight 초대만 받으면 됩니다. 안경을 연결할 때만 Meta 베타를 추가로 신청하세요.">For the demo and iPhone voice calls, you only need a TestFlight invite. Request a Meta beta invite only if you want to connect your glasses.</p>
+<table class="access">
+<caption data-ko="어떤 초대가 필요한가요?">Which invitations do I need?</caption>
+<thead><tr><th scope="col" data-ko="사용할 기능">I want to try</th><th scope="col">TestFlight</th><th scope="col" data-ko="Meta 베타">Meta beta</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-ko="오프라인 데모">Offline demo</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
+<tr><th scope="row" data-ko="iPhone 음성 통화">iPhone voice calls</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
+<tr><th scope="row" data-ko="안경 촬영 및 사진 전송">Photos from glasses</th><td data-ko="필요">Yes</td><td data-ko="필요">Yes</td></tr>
+</tbody></table>
 <div class="art" aria-hidden="true"><div class="halo"></div><div class="rings"></div><img src="/media/dot.png" width="1254" height="1254" alt=""></div>
 </div>
 <div>
 <article>
-<small>01 &nbsp; / &nbsp; TESTFLIGHT</small>
+<small>TESTFLIGHT</small>
 <h2 data-ko="iPhone에서 시작하기">Start on iPhone</h2>
 <p data-ko="아직 Dotcha 공개 초대 링크가 없습니다. 이미 초대를 받았다면 TestFlight를 설치하고 초대 링크를 여세요.">The public Dotcha invitation isn’t available yet. If you already have an invitation, install TestFlight and open your invite link.</p>
-<p data-ko="오프라인 데모와 iPhone 음성 통화에는 Meta 초대가 필요 없어요.">You can try the offline demo and make iPhone calls without a Meta invitation.</p>
+<p data-ko="안경을 연결하지 않는다면 아래 신청서는 건너뛰세요. 데모는 로그인 없이, 통화는 Dot 통화가 지원되는 ChatGPT 계정으로 이용할 수 있어요.">Skip the form below if you’re using just your iPhone. The demo works offline. Calls require a ChatGPT account with Dot calling access.</p>
 <a class="pill" href="https://apps.apple.com/app/testflight/id899247664"><span data-ko="TestFlight 설치">Get TestFlight</span> ↗</a>
 </article>
 <article>
-<small data-ko="02  /  META 안경 · 선택 사항">02 &nbsp; / &nbsp; META GLASSES · OPTIONAL</small>
+<small data-ko="안경 연결 시에만 신청">ONLY FOR GLASSES</small>
 <h2 data-ko="안경 베타 초대 신청">Request glasses access</h2>
 <p data-ko="Meta AI에 연결된 개인 Meta 계정의 이메일을 입력하세요. 개발자가 확인한 뒤 Meta에서 초대를 보냅니다. 메일을 받으면 초대를 수락하세요.">Use the email linked to your personal Meta account in Meta AI. The developer reviews requests manually. When you receive the invitation from Meta, accept it to connect your glasses.</p>
 <a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSfWemoO_KLKE5WG-9-0KbGAySxcpRIiV8aL3QQ4lAUMMjlI5Q/viewform"><span data-ko="비공개 신청서 열기">Open private sign-up form</span> ↗</a>

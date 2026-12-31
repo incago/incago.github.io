@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#faf9f6">
 <meta name="description" content="Call your personal ChatGPT Dot on iPhone, connect Ray-Ban Meta glasses, and ask about what you see.">
 <title>Dotcha — A second pair of eyes</title>
-<link rel="icon" href="/media/icon.png"><link rel="stylesheet" href="/site.css">
+<link rel="icon" href="/media/icon.png"><link rel="stylesheet" href="/site.css?v=beta2">
 <script defer src="/site.js"></script>
 </head>
 <body>
@@ -17,7 +17,7 @@
 <div class="intro">
 <div class="tag"><span></span><b data-ko="iPhone · TestFlight">iPhone · TestFlight</b></div>
 <h1 data-ko="보이는 대로,|물어보세요">Ask about<br>what you see</h1>
-<p data-ko="안경 너머의 풍경이 궁금할 때, 내 Dot에게 전화를 걸고 사진 한 장으로 대화를 이어 가세요.">Call your personal ChatGPT Dot. Share a photo from your Ray-Ban Meta glasses and hear the answer in the same call.</p>
+<p data-ko="iPhone으로 내 Dot과 통화해 보세요. 안경 없이도 TestFlight만으로 시작할 수 있어요. Ray-Ban Meta 안경을 연결하면 사진으로도 질문할 수 있습니다.">Call your personal ChatGPT Dot on iPhone with just TestFlight. Add Ray-Ban Meta glasses to ask questions about what you see.</p>
 <a class="pill" href="/dotcha/beta/"><span data-ko="베타 신청하기">Beta access</span><span aria-hidden="true">→</span></a>
 </div>
 <div class="art" aria-hidden="true">
@@ -33,13 +33,22 @@
 </div>
 </section>
 <section id="setup">
-<div><div class="tag"><span></span>TestFlight</div><h2 data-ko="시작하기 전에">Before your first call</h2>
+<div><div class="tag"><span></span>TestFlight</div><h2 data-ko="베타 참여 방법">Joining the beta</h2>
+<p data-ko="데모와 iPhone 음성 통화는 TestFlight 초대만 받으면 됩니다. 안경을 연결할 때만 Meta 베타를 추가로 신청하세요.">For the demo and iPhone voice calls, you only need a TestFlight invite. Request a Meta beta invite only if you want to connect your glasses.</p>
+<table class="access">
+<caption data-ko="어떤 초대가 필요한가요?">Which invitations do I need?</caption>
+<thead><tr><th scope="col" data-ko="사용할 기능">I want to try</th><th scope="col">TestFlight</th><th scope="col" data-ko="Meta 베타">Meta beta</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-ko="오프라인 데모">Offline demo</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
+<tr><th scope="row" data-ko="iPhone 음성 통화">iPhone voice calls</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
+<tr><th scope="row" data-ko="안경 촬영 및 사진 전송">Photos from glasses</th><td data-ko="필요">Yes</td><td data-ko="필요">Yes</td></tr>
+</tbody></table>
 <p data-ko="Dotcha는 독립적인 실험 앱입니다. 비공식 ChatGPT 웹 연동을 사용하므로 계정이나 서비스 변경에 따라 기능이 제한될 수 있어요.">Dotcha is an independent experiment using unofficial ChatGPT web interfaces. Availability depends on your account and can change.</p>
 <a class="pill" href="https://apps.apple.com/app/testflight/id899247664"><span data-ko="TestFlight 설치">Get TestFlight</span> ↗</a></div>
 <ol>
 <li><h3 data-ko="iPhone에 설치">Install on iPhone</h3><p data-ko="iOS 26.5 이상이 필요합니다. TestFlight를 설치한 뒤 Dotcha 초대장을 열어 주세요. 현재 공개 초대 링크는 없습니다.">Use iOS 26.5 or later. Install TestFlight, then open your Dotcha invitation. A public invite link is not available yet.</p></li>
-<li><h3 data-ko="ChatGPT에 로그인">Sign in to ChatGPT</h3><p data-ko="홈에서 로그인 없이 데모를 체험할 수 있어요. 실제 통화에는 개인 Dot 통화가 가능한 계정과 마이크 권한이 필요합니다.">Try the offline demo from the home screen without signing in. For live calls, sign in with a personal Dot calling account and allow microphone access.</p></li>
-<li><h3 data-ko="안경 연결은 선택 사항">Add glasses if you have them</h3><p data-ko="별도의 Meta 베타 초대를 수락하고 Meta AI에서 안경을 페어링하세요. Dotcha에서 안경을 등록하고 통화 전에 카메라 사용을 허용하세요.">Accept the separate Meta beta invitation. Pair your glasses in Meta AI, register in Dotcha and allow camera access before calling.</p><a href="/dotcha/beta/" data-ko="안경 베타 신청하기 →">Request glasses access →</a><br><a href="https://wearables.meta.com/invites" data-ko="Meta 초대 확인 ↗">Check Meta invitations ↗</a></li>
+<li><h3 data-ko="통화하려면 로그인">Sign in for calls</h3><p data-ko="홈에서 로그인 없이 데모를 체험할 수 있어요. 실제 통화에는 개인 Dot 통화가 가능한 계정과 마이크 권한이 필요합니다.">Try the offline demo from the home screen without signing in. For live calls, sign in with a personal Dot calling account and allow microphone access.</p></li>
+<li><h3 data-ko="안경을 연결할 때만">Only if you’re connecting glasses</h3><p data-ko="Meta 베타 초대를 신청하고 수락한 뒤 Meta AI에서 안경을 페어링하세요. Dotcha에서 안경을 등록하고 통화 전에 카메라 사용을 허용하세요.">Request and accept a Meta beta invitation. Pair your glasses in Meta AI, register in Dotcha and allow camera access before calling.</p><a href="/dotcha/beta/" data-ko="안경 베타 신청하기 →">Request glasses access →</a><br><a href="https://wearables.meta.com/invites" data-ko="Meta 초대 확인 ↗">Check Meta invitations ↗</a></li>
 </ol></section>
 </main>
 <footer><strong>Dotcha</strong><a href="/privacy/" data-ko="개인정보 처리방침">Privacy</a><a href="/terms/" data-ko="이용약관">Terms</a><a href="https://github.com/incago/Dotcha/issues" data-ko="도움말 ↗">Support ↗</a></footer>

@@ -11,3 +11,14 @@ h1,h2,h3{line-height:1.02;letter-spacing:-.068em;font-weight:650;text-wrap:balan
 @media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;padding:12px 0 58px}.art{grid-row:1;width:min(76vw,380px);margin:0 auto 20px}.tag,.pill,.intro p{margin-inline:auto}h1{font-size:clamp(48px,11.8vw,82px);margin:22px 0 18px}.gallery,#setup{grid-template-columns:1fr;gap:24px}.gallery article{padding:28px}.gallery img{max-width:305px;margin:0 auto max(-45%,-130px)}#setup{gap:60px}#setup>div{text-align:center}#setup p{margin-inline:auto}header{height:76px}.word{font-size:23px;gap:7px}.word svg{width:36px}nav,footer{gap:17px;font-size:14px}#tour,#setup{padding:55px 0}footer{flex-wrap:wrap}#lang{padding:5px 12px}}
 @media(max-width:530px){nav a:first-child{display:none}h2{margin-bottom:30px}.pill{margin-top:24px}.intro p{font-size:17px}footer strong{width:100%}li{padding-left:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+
+.access{width:100%;border-spacing:0;background:white;border:1px solid #dedce6;border-radius:18px;overflow:hidden;font-size:clamp(14px,1.35vw,16px);line-height:1.35;margin:24px 0;text-align:center}
+.access caption{text-align:left;font-weight:650;font-size:18px;margin-bottom:10px}
+.access :is(th,td){padding:14px 6px}
+.access tr>:first-child{text-align:left;padding-left:14px;width:45%}
+.access thead{background:#eee9ff;color:#413269}
+.access tbody th{font-weight:500}
+.access tbody :is(td,th){border-top:1px solid #eeeaf5}
+.access td{color:#5539ba;font-weight:700}
+.access .skip{color:#625e71;font-weight:400}
+@media(max-width:530px){.access thead{font-size:13px}.access tr>:first-child{width:40%;padding-left:9px}.access :is(th,td){padding:12px 4px}}
