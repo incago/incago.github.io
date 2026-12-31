@@ -7,8 +7,8 @@
 <meta name="description" content="Try Dotcha on iPhone and request a private invitation to connect your Ray-Ban Meta glasses.">
 <meta name="referrer" content="no-referrer">
 <title>Dotcha — Beta access</title>
-<link rel="icon" href="/media/icon.png"><link rel="stylesheet" href="/site.css?v=beta2">
-<script defer src="/site.js"></script>
+<link rel="icon" href="/media/icon.png"><link rel="stylesheet" href="/site.css?v=5lang">
+<script defer src="/site.js?v=5lang"></script>
 <style>
 main{max-width:1080px;padding:4vh 0 9vh;display:grid;grid-template-columns:44fr 56fr;gap:6%;align-items:start}
 h1{font-size:clamp(50px,5.8vw,82px)}
@@ -22,47 +22,53 @@ small{font-size:13px;color:#6144bc;font-weight:700;letter-spacing:.04em}
 article .pill{margin:22px 0 0;font-size:16px;padding:14px 20px;gap:10px}
 article a:not(.pill){text-decoration:underline;text-underline-offset:3px}
 .note{margin-top:18px;color:#625e71;font-size:14px}
-@media(max-width:850px){main{display:block;max-width:560px;padding:10px 0 48px}.lead{position:relative;padding:18px 0 26px}.art{position:absolute;width:24%;right:0;top:0;margin:0}.lead p{font-size:17px;max-width:none}.lead h1{font-size:clamp(30px,8.5vw,48px);margin:20px 0 14px}.tag{margin:0}}
+@media(max-width:850px){main{display:block;max-width:560px;padding:10px 0 48px}.lead{position:relative;padding:18px 0 26px}.art{display:none}.lead p{font-size:17px;max-width:none}.lead h1{font-size:clamp(30px,8.5vw,48px);margin:20px 0 14px}.tag{margin:0}}
 </style>
 </head>
 <body>
 <header><a class="word" href="/" aria-label="Dotcha home"><svg width="45" height="24" viewBox="0 0 66 32" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><circle cx="17" cy="16" r="13"/><circle cx="49" cy="16" r="13"/><path d="M30 15Q33 12 36 15M0 14h4m58 0h4"/></svg>Dotcha</a>
-<nav><a href="/" data-ko="앱 소개">Overview</a><a href="https://github.com/incago/Dotcha">GitHub ↗</a><button id="lang" lang="ko">한국어</button></nav></header>
+<nav><a href="/" data-ko="앱 소개" data-ja="アプリについて" data-zh="应用介绍" data-es="Acerca de Dotcha">Overview</a><a href="https://github.com/incago/Dotcha">GitHub ↗</a><select id="lang" aria-label="Language">
+<option value="en" lang="en">English</option>
+<option value="ko" lang="ko">한국어</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="zh-Hans" lang="zh-Hans">简体中文</option>
+<option value="es" lang="es">Español</option>
+</select></nav></header>
 <main>
 <div class="lead">
 <div class="tag"><span></span><b>iPhone · iOS 26.5+</b></div>
-<h1 data-ko="Dotcha 베타">Dotcha beta</h1>
-<p data-ko="데모와 iPhone 음성 통화는 TestFlight 초대만 받으면 됩니다. 안경을 Bluetooth 통화용으로만 써도 마찬가지예요. 안경으로 사진을 찍어 전송하려면 Meta 베타도 신청하세요.">For the demo and iPhone voice calls, you only need a TestFlight invite. That includes calls using your glasses as a Bluetooth headset. To take and send photos with your glasses, request a Meta beta invite too.</p>
+<h1 data-ko="Dotcha 베타" data-ja="Dotcha ベータ" data-zh="Dotcha 测试版" data-es="Beta de Dotcha">Dotcha beta</h1>
+<p data-ko="데모와 iPhone 음성 통화는 TestFlight 초대만 받으면 됩니다. 안경을 Bluetooth 통화용으로만 써도 마찬가지예요. 안경으로 사진을 찍어 전송하려면 Meta 베타도 신청하세요." data-ja="デモと音声通話には TestFlight の招待だけで十分です。グラスを Bluetooth ヘッドセットとして使う場合も同じです。グラスで撮影して写真を送るには Meta ベータにもお申し込みください。" data-zh="体验演示或进行语音通话只需 TestFlight 邀请，使用眼镜作为蓝牙耳机也一样。要用眼镜拍照并发送照片，还需申请 Meta Beta 邀请。" data-es="Para la demo y las llamadas basta con la invitación de TestFlight, incluso si usas las gafas como auriculares Bluetooth. Para hacer y enviar fotos con las gafas, solicita también la invitación de Meta.">For the demo and iPhone voice calls, you only need a TestFlight invite. That includes calls using your glasses as a Bluetooth headset. To take and send photos with your glasses, request a Meta beta invite too.</p>
 <table class="access">
-<caption data-ko="어떤 초대가 필요한가요?">Which invitations do I need?</caption>
-<thead><tr><th scope="col" data-ko="사용할 기능">I want to try</th><th scope="col">TestFlight</th><th scope="col" data-ko="Meta 베타">Meta beta</th></tr></thead>
+<caption data-ko="어떤 초대가 필요한가요?" data-ja="どの招待が必要ですか？" data-zh="需要哪些邀请？" data-es="¿Qué invitación necesito?">Which invitations do I need?</caption>
+<thead><tr><th scope="col" data-ko="사용할 기능" data-ja="使いたい機能" data-zh="功能" data-es="Función">I want to try</th><th scope="col">TestFlight</th><th scope="col" data-ko="Meta 베타" data-ja="Meta ベータ" data-zh="Meta 测试" data-es="Beta de Meta">Meta beta</th></tr></thead>
 <tbody>
-<tr><th scope="row" data-ko="오프라인 데모">Offline demo</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
-<tr><th scope="row" data-ko="iPhone으로 Dot과 통화하기">Call your Dot on iPhone</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
-<tr><th scope="row" data-ko="안경으로 Dot과 통화하기 (Bluetooth 오디오)">Call your Dot through glasses (Bluetooth audio)</th><td data-ko="필요">Yes</td><td class="skip" data-ko="불필요">No</td></tr>
-<tr><th scope="row" data-ko="안경 촬영 및 사진 전송">Photos from glasses</th><td data-ko="필요">Yes</td><td data-ko="필요">Yes</td></tr>
+<tr><th scope="row" data-ko="오프라인 데모" data-ja="オフラインデモ" data-zh="离线演示" data-es="Demo sin conexión">Offline demo</th><td data-ko="필요" data-ja="必要" data-zh="需要" data-es="Sí">Yes</td><td class="skip" data-ko="불필요" data-ja="不要" data-zh="不需要" data-es="No">No</td></tr>
+<tr><th scope="row" data-ko="iPhone으로 Dot과 통화하기" data-ja="iPhone で Dot と通話" data-zh="用 iPhone 与 Dot 通话" data-es="Llamar a Dot desde el iPhone">Call your Dot on iPhone</th><td data-ko="필요" data-ja="必要" data-zh="需要" data-es="Sí">Yes</td><td class="skip" data-ko="불필요" data-ja="不要" data-zh="不需要" data-es="No">No</td></tr>
+<tr><th scope="row" data-ko="안경으로 Dot과 통화하기 (Bluetooth 오디오)" data-ja="グラスで Dot と通話（Bluetooth 音声）" data-zh="用眼镜与 Dot 通话（蓝牙音频）" data-es="Llamar a Dot con las gafas (audio Bluetooth)">Call your Dot through glasses (Bluetooth audio)</th><td data-ko="필요" data-ja="必要" data-zh="需要" data-es="Sí">Yes</td><td class="skip" data-ko="불필요" data-ja="不要" data-zh="不需要" data-es="No">No</td></tr>
+<tr><th scope="row" data-ko="안경 촬영 및 사진 전송" data-ja="グラスで写真を撮影・送信" data-zh="用眼镜拍照并发送" data-es="Hacer y enviar fotos con las gafas">Photos from glasses</th><td data-ko="필요" data-ja="必要" data-zh="需要" data-es="Sí">Yes</td><td data-ko="필요" data-ja="必要" data-zh="需要" data-es="Sí">Yes</td></tr>
 </tbody></table>
-<p style="font-size:16px;margin:0 0 20px" data-ko="Apple 계정과 Meta 계정의 이메일은 달라도 됩니다. TestFlight 공개 링크로 참여할 때는 개발자에게 Apple 이메일을 보낼 필요가 없어요. 안경 초대에는 Meta AI에서 사용하는 이메일만 알려 주세요.">Your Apple and Meta emails can be different. Joining through a public TestFlight link doesn’t require sending the developer your Apple email. For glasses, provide only the email you use in Meta AI.</p>
+<p style="font-size:16px;margin:0 0 20px" data-ko="Apple 계정과 Meta 계정의 이메일은 달라도 됩니다. TestFlight 공개 링크로 참여할 때는 개발자에게 Apple 이메일을 보낼 필요가 없어요. 안경 초대에는 Meta AI에서 사용하는 이메일만 알려 주세요." data-ja="Apple と Meta のメールアドレスは別でも構いません。TestFlight の公開リンクで参加する際、Apple のアドレスを開発者に伝える必要はありません。グラスの招待には Meta AI で使うアドレスだけをお知らせください。" data-zh="Apple 和 Meta 账户可以使用不同的邮箱。通过 TestFlight 公开链接加入时，无需向开发者提供 Apple 邮箱。申请眼镜测试邀请时，只需填写用于 Meta AI 的邮箱。" data-es="Puedes usar correos distintos para Apple y Meta. Con el enlace público de TestFlight no necesitas enviar al desarrollador tu correo de Apple. Para la invitación de las gafas, indica solo el correo que usas en Meta AI.">Your Apple and Meta emails can be different. Joining through a public TestFlight link doesn’t require sending the developer your Apple email. For glasses, provide only the email you use in Meta AI.</p>
 <div class="art" aria-hidden="true"><div class="halo"></div><div class="rings"></div><img src="/media/dot.png" width="1254" height="1254" alt=""></div>
 </div>
 <div>
 <article>
 <small>TESTFLIGHT</small>
-<h2 data-ko="iPhone에서 시작하기">Start on iPhone</h2>
-<p data-ko="iOS 26.5 이상에서 TestFlight를 설치한 뒤 Dotcha 초대 링크를 여세요. Apple이 외부 테스트를 승인해야 참여할 수 있습니다. 참여가 열리지 않으면 승인 후 같은 링크로 다시 시도해 주세요.">Install TestFlight on iOS 26.5 or later, then open the Dotcha invitation. Enrollment requires Apple’s approval for external testing. If enrollment isn’t open yet, try the same link after approval.</p>
-<p data-ko="데모나 음성 통화만 이용한다면 아래 신청서는 건너뛰세요. 데모는 로그인 없이, 통화는 Dot 통화가 지원되는 ChatGPT 계정으로 이용할 수 있어요.">Skip the form below for the demo or voice calls alone. The demo works offline. Calls require a ChatGPT account with Dot calling access.</p>
-<a class="pill" href="https://testflight.apple.com/join/cP6KPUeH"><span data-ko="Dotcha 베타 초대 열기">Open Dotcha in TestFlight</span> ↗</a>
-<p style="margin-top:16px;font-size:15px"><a style="text-decoration:underline" href="https://apps.apple.com/app/testflight/id899247664" data-ko="TestFlight 앱 설치 ↗">Install the TestFlight app ↗</a></p>
+<h2 data-ko="iPhone에서 시작하기" data-ja="iPhone で始める" data-zh="在 iPhone 上开始使用" data-es="Empieza en el iPhone">Start on iPhone</h2>
+<p data-ko="iOS 26.5 이상에서 TestFlight를 설치한 뒤 Dotcha 초대 링크를 여세요. Apple이 외부 테스트를 승인해야 참여할 수 있습니다. 참여가 열리지 않으면 승인 후 같은 링크로 다시 시도해 주세요." data-ja="iOS 26.5 以降で TestFlight をインストールし、Dotcha の招待リンクを開いてください。外部テストには Apple の承認が必要です。まだ参加できない場合は、承認後に同じリンクをお試しください。" data-zh="在 iOS 26.5 或更高版本上安装 TestFlight，然后打开 Dotcha 邀请链接。外部测试需要 Apple 批准。如果暂时无法加入，请在获批后重新打开同一链接。" data-es="Instala TestFlight en iOS 26.5 o posterior y abre la invitación de Dotcha. Las pruebas externas requieren la aprobación de Apple. Si aún no puedes unirte, vuelve a usar el mismo enlace cuando Apple las apruebe.">Install TestFlight on iOS 26.5 or later, then open the Dotcha invitation. Enrollment requires Apple’s approval for external testing. If enrollment isn’t open yet, try the same link after approval.</p>
+<p data-ko="데모나 음성 통화만 이용한다면 아래 신청서는 건너뛰세요. 데모는 로그인 없이, 통화는 Dot 통화가 지원되는 ChatGPT 계정으로 이용할 수 있어요." data-ja="デモや通話だけなら下のフォームは不要です。デモはログインなしで使えます。通話には Dot に電話できる ChatGPT アカウントが必要です。" data-zh="只体验演示或使用语音通话，可跳过下方表单。演示无需登录，通话需要支持 Dot 通话的 ChatGPT 账户。" data-es="Si solo quieres probar la demo o llamar, omite el formulario. La demo no requiere iniciar sesión. Para llamar necesitas una cuenta de ChatGPT con llamadas a Dot.">Skip the form below for the demo or voice calls alone. The demo works offline. Calls require a ChatGPT account with Dot calling access.</p>
+<a class="pill" href="https://testflight.apple.com/join/cP6KPUeH"><span data-ko="Dotcha 베타 초대 열기" data-ja="TestFlight で Dotcha を開く" data-zh="在 TestFlight 中打开 Dotcha" data-es="Abrir Dotcha en TestFlight">Open Dotcha in TestFlight</span> ↗</a>
+<p style="margin-top:16px;font-size:15px"><a style="text-decoration:underline" href="https://apps.apple.com/app/testflight/id899247664" data-ko="TestFlight 앱 설치 ↗" data-ja="TestFlight をインストール ↗" data-zh="安装 TestFlight ↗" data-es="Instalar TestFlight ↗">Install the TestFlight app ↗</a></p>
 </article>
 <article>
-<small data-ko="안경으로 사진을 찍어 전송할 때만 신청">ONLY FOR TAKING AND SENDING PHOTOS WITH GLASSES</small>
-<h2 data-ko="Meta 베타 초대 신청">Request a Meta beta invite</h2>
-<p data-ko="Meta AI에 연결된 개인 Meta 계정의 이메일을 입력하세요. 개발자가 확인한 뒤 Meta에서 초대를 보냅니다. 메일을 받으면 초대를 수락하세요.">Use the email linked to your personal Meta account in Meta AI. The developer reviews requests manually. When you receive the invitation from Meta, accept it to use the glasses camera.</p>
-<a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSfWemoO_KLKE5WG-9-0KbGAySxcpRIiV8aL3QQ4lAUMMjlI5Q/viewform"><span data-ko="비공개 신청서 열기">Open private sign-up form</span> ↗</a>
-<p class="note" data-ko="Google Forms로 접수하며 응답은 공개되지 않습니다. 개발자는 안경 초대를 위해서만 주소를 Meta에 전달합니다. 댓글에 이메일을 남기지 마세요.">Google Forms keeps responses private. The developer shares your email with Meta only to send your glasses invitation. Please keep your email out of public comments.</p>
-<p class="note"><span data-ko="양식 대신 Meta 계정 이메일로 직접 신청하려면">Prefer email? Send your Meta account email to</span> <a href="mailto:incago@gmail.com?subject=Dotcha%20Meta%20beta%20request">incago@gmail.com</a></p>
-<p class="note"><a href="https://wearables.meta.com/invites" data-ko="받은 Meta 초대 확인 ↗">Check your Meta invitations ↗</a></p>
+<small data-ko="안경으로 사진을 찍어 전송할 때만 신청" data-ja="グラスで撮影して写真を送る場合のみ" data-zh="仅在使用眼镜拍照并发送时申请" data-es="Solo para hacer y enviar fotos con las gafas">ONLY FOR TAKING AND SENDING PHOTOS WITH GLASSES</small>
+<h2 data-ko="Meta 베타 초대 신청" data-ja="Meta ベータの招待を申請" data-zh="申请 Meta 测试邀请" data-es="Solicita la invitación de Meta">Request a Meta beta invite</h2>
+<p data-ko="Meta AI에 연결된 개인 Meta 계정의 이메일을 입력하세요. 개발자가 확인한 뒤 Meta에서 초대를 보냅니다. 메일을 받으면 초대를 수락하세요." data-ja="Meta AI で使う個人の Meta アカウントのメールアドレスを入力してください。開発者が確認すると Meta から招待が届きます。メールで招待を承諾してください。" data-zh="填写用于 Meta AI 的个人 Meta 账户邮箱。开发者确认后，Meta 会发出邀请。请在邮件中接受邀请。" data-es="Indica el correo de la cuenta personal de Meta que usas en Meta AI. El desarrollador revisa cada solicitud. Cuando recibas el correo de Meta, acepta la invitación.">Use the email linked to your personal Meta account in Meta AI. The developer reviews requests manually. When you receive the invitation from Meta, accept it to use the glasses camera.</p>
+<a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSfWemoO_KLKE5WG-9-0KbGAySxcpRIiV8aL3QQ4lAUMMjlI5Q/viewform"><span data-ko="비공개 신청서 열기" data-ja="非公開の申請フォームを開く" data-zh="打开私密申请表" data-es="Abrir formulario privado">Open private sign-up form</span> ↗</a>
+<p class="note" data-ko="Google Forms로 접수하며 응답은 공개되지 않습니다. 개발자는 안경 초대를 위해서만 주소를 Meta에 전달합니다. 댓글에 이메일을 남기지 마세요." data-ja="Google フォームの回答は非公開です。開発者は招待のためだけにメールアドレスを Meta に伝えます。コメント欄にはアドレスを書かないでください。" data-zh="Google 表单的回复不会公开。开发者仅为发送邀请而向 Meta 提供你的邮箱。请勿在评论区留下邮箱。" data-es="Las respuestas de Google Forms son privadas. El desarrollador comparte tu correo con Meta solo para enviarte la invitación. No publiques tu dirección en los comentarios.">Google Forms keeps responses private. The developer shares your email with Meta only to send your glasses invitation. Please keep your email out of public comments.</p>
+<p class="note"><span data-ko="양식 대신 Meta 계정 이메일로 직접 신청하려면" data-ja="メールで申し込む場合は Meta アカウントのアドレスをこちらへ：" data-zh="也可将 Meta 账户邮箱发送至：" data-es="También puedes enviar tu correo de Meta a">Prefer email? Send your Meta account email to</span> <a href="mailto:incago@gmail.com?subject=Dotcha%20Meta%20beta%20request">incago@gmail.com</a></p>
+<p class="note"><a href="https://wearables.meta.com/invites" data-ko="받은 Meta 초대 확인 ↗" data-ja="届いた Meta の招待を確認 ↗" data-zh="查看收到的 Meta 邀请 ↗" data-es="Ver mis invitaciones de Meta ↗">Check your Meta invitations ↗</a></p>
 </article>
 </div></main>
-<footer><strong>Dotcha</strong><a href="/privacy/" data-ko="개인정보 처리방침">Privacy</a><a href="/terms/" data-ko="이용약관">Terms</a><a href="https://github.com/incago/Dotcha/issues" data-ko="도움말 ↗">Support ↗</a></footer>
+<footer><strong>Dotcha</strong><a href="/privacy/" data-ko="개인정보 처리방침" data-ja="プライバシーポリシー" data-zh="隐私政策" data-es="Privacidad">Privacy</a><a href="/terms/" data-ko="이용약관" data-ja="利用規約" data-zh="使用条款" data-es="Condiciones">Terms</a><a href="https://github.com/incago/Dotcha/issues" data-ko="도움말 ↗" data-ja="サポート ↗" data-zh="帮助 ↗" data-es="Ayuda ↗">Support ↗</a></footer>
 </body></html>

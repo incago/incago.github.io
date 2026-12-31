@@ -12,13 +12,30 @@ h1,h2,h3{line-height:1.02;letter-spacing:-.068em;font-weight:650;text-wrap:balan
 @media(max-width:530px){nav a:first-child{display:none}h2{margin-bottom:30px}.pill{margin-top:24px}.intro p{font-size:17px}footer strong{width:100%}li{padding-left:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
 
-.access{width:100%;border-spacing:0;background:white;border:1px solid #dedce6;border-radius:18px;overflow:hidden;font-size:clamp(14px,1.35vw,16px);line-height:1.35;margin:24px 0;text-align:center}
+.access{width:100%;border-spacing:0;background:white;border:1px solid #dedce6;border-radius:18px;overflow:visible;font-size:clamp(14px,1.35vw,16px);line-height:1.35;margin:24px 0;text-align:center}
 .access caption{text-align:left;font-weight:650;font-size:18px;margin-bottom:10px}
 .access :is(th,td){padding:14px 6px}
 .access tr>:first-child{text-align:left;padding-left:14px;width:45%}
-.access thead{background:#eee9ff;color:#413269}
+.access thead{color:#413269}
+.access thead th{background:#eee9ff}
+.access thead th:first-child{border-top-left-radius:17px}
+.access thead th:last-child{border-top-right-radius:17px}
 .access tbody th{font-weight:500}
 .access tbody :is(td,th){border-top:1px solid #eeeaf5}
 .access td{color:#5539ba;font-weight:700}
 .access .skip{color:#625e71;font-weight:400}
 @media(max-width:530px){.access thead{font-size:13px}.access tr>:first-child{width:40%;padding-left:9px}.access :is(th,td){padding:12px 4px}}
+
+#lang{background:#fff;color:inherit;cursor:pointer;font:inherit;font-size:14px;max-width:120px}
+#lang:focus-visible{outline:3px solid #7c66e5;outline-offset:3px}
+html{overflow-wrap:anywhere}
+html:not(:lang(ko)){word-break:normal}
+html:is(:lang(ja),:lang(zh),:lang(ko)) :is(h1,h2,h3){line-height:1.18;letter-spacing:-.04em}
+.access{table-layout:fixed}
+.access caption{padding-left:2px;line-height:1.5;letter-spacing:normal}
+.access :is(th,td):lang(ko){word-break:keep-all}
+main>div,#setup>div,.gallery article{min-width:0}
+.pill{max-width:100%}
+@media(max-width:600px){nav a:first-child{display:none}nav{gap:10px}#lang{padding:6px 8px}}
+@media(max-width:390px){nav a{display:none}.access thead{font-size:12px}.access tr>:first-child{width:42%}}
+@media(min-width:851px){.hero h1:lang(es){font-size:clamp(42px,5.4vw,74px)}}
