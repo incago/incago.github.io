@@ -39,3 +39,26 @@ main>div,#setup>div,.gallery article{min-width:0}
 @media(max-width:600px){nav a:first-child{display:none}nav{gap:10px}#lang{padding:6px 8px}}
 @media(max-width:390px){nav a{display:none}.access thead{font-size:12px}.access tr>:first-child{width:42%}}
 @media(min-width:851px){.hero h1:lang(es){font-size:clamp(42px,5.4vw,74px)}}
+
+/* Offer the public app and the optional glasses invitation separately. */
+.hero h1:is(:lang(en),:lang(es)){letter-spacing:-.045em;word-spacing:.04em}
+.beta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.beta-actions .pill,.setup-steps .pill{justify-content:center;gap:10px;margin:0;padding:15px 22px;min-height:54px;font-size:16px;text-decoration:none;line-height:1.35}
+.beta-actions svg{flex:none}
+.meta-apply{background:#eae4ff;color:#39276e}
+.beta-guide{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-size:15px;color:#584399;font-weight:550}
+.beta-guide:hover{text-decoration:underline;text-underline-offset:4px}
+.setup-steps .pill{margin:0 0 16px}
+.setup-steps li>p{max-width:none;margin-bottom:18px}
+.setup-steps li>p:last-child{margin-bottom:26px}
+@media(max-width:850px){
+  .intro .tag{justify-content:center}
+  .hero .art{width:min(63vw,28svh,310px)}
+  .hero{min-height:0;padding-top:4px;padding-bottom:36px}
+  .beta-actions{justify-content:center;margin-top:24px}
+}
+@media(max-width:560px){
+  .beta-actions{flex-direction:column;max-width:360px;margin-inline:auto;gap:10px}
+  .beta-actions .pill{width:100%}
+  .setup-steps .pill{padding:14px 15px;font-size:15px}
+}
